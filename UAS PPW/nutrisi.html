@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panduan Nutrisi - FitLife</title>
+  <link rel="stylesheet" href="style (2).css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">⚡ FitLife</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="program.html">Program</a></li>
+      <li><a href="nutrisi.html" class="active">Nutrisi</a></li>
+      <li><a href="jadwal.html">Jadwal</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Panduan Nutrisi</h1>
+      <p>Makan yang benar adalah 70% kunci kesuksesan latihanmu</p>
+    </div>
+  </div>
+
+  <!-- KALKULATOR KALORI -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Kalkulator Kalori Harian</h2>
+      <p class="section-sub">Hitung kebutuhan kalorimu berdasarkan data pribadi</p>
+
+      <div class="calculator-box">
+        <div class="calc-form">
+          <div class="form-group">
+            <label>Berat Badan (kg)</label>
+            <input type="number" id="berat" placeholder="Contoh: 70" />
+          </div>
+          <div class="form-group">
+            <label>Tinggi Badan (cm)</label>
+            <input type="number" id="tinggi" placeholder="Contoh: 170" />
+          </div>
+          <div class="form-group">
+            <label>Usia (tahun)</label>
+            <input type="number" id="usia" placeholder="Contoh: 25" />
+          </div>
+          <div class="form-group">
+            <label>Jenis Kelamin</label>
+            <select id="gender">
+              <option value="pria">Pria</option>
+              <option value="wanita">Wanita</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Level Aktivitas</label>
+            <select id="aktivitas">
+              <option value="1.2">Tidak aktif (kerja duduk)</option>
+              <option value="1.375">Ringan (1-3x latihan/minggu)</option>
+              <option value="1.55">Sedang (3-5x latihan/minggu)</option>
+              <option value="1.725">Aktif (6-7x latihan/minggu)</option>
+            </select>
+          </div>
+          <button class="btn-primary" onclick="hitungKalori()">Hitung Kalori</button>
+        </div>
+        <div class="calc-result" id="calcResult">
+          <div class="result-placeholder">
+            <span>🔢</span>
+            <p>Isi form di samping untuk melihat kebutuhan kalorimu</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAKRO -->
+  <section class="section bg-dark">
+    <div class="container">
+      <h2 class="section-title white">Memahami Makronutrien</h2>
+      <p class="section-sub white">Tiga pilar utama nutrisi yang perlu kamu tahu</p>
+      <div class="card-grid">
+        <div class="card dark-card">
+          <div class="card-icon">🥩</div>
+          <h3>Protein</h3>
+          <p>Membangun dan memperbaiki otot. Konsumsi 1.6–2.2 gram per kg berat badan per hari untuk yang aktif berlatih.</p>
+          <p class="tip-text">💡 Sumber: ayam, ikan, telur, tahu, tempe</p>
+        </div>
+        <div class="card dark-card">
+          <div class="card-icon">🍚</div>
+          <h3>Karbohidrat</h3>
+          <p>Sumber energi utama untuk latihan. Pilih karbohidrat kompleks agar energi stabil sepanjang hari.</p>
+          <p class="tip-text">💡 Sumber: nasi merah, oat, kentang, singkong</p>
+        </div>
+        <div class="card dark-card">
+          <div class="card-icon">🥑</div>
+          <h3>Lemak Sehat</h3>
+          <p>Penting untuk hormon dan penyerapan vitamin. Jangan hindari lemak, pilih sumber yang tepat.</p>
+          <p class="tip-text">💡 Sumber: alpukat, kacang, minyak zaitun, ikan</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEAL PLAN -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Contoh Meal Plan Harian</h2>
+      <p class="section-sub">Referensi pola makan untuk hari latihan</p>
+      <div class="meal-plan">
+        <div class="meal-item">
+          <div class="meal-time">06.00</div>
+          <div class="meal-content">
+            <h4>Sarapan</h4>
+            <p>Oatmeal + pisang + 2 telur rebus + segelas susu rendah lemak</p>
+            <span class="meal-kkal">~500 kkal</span>
+          </div>
+        </div>
+        <div class="meal-item">
+          <div class="meal-time">09.30</div>
+          <div class="meal-content">
+            <h4>Snack Pagi</h4>
+            <p>Segenggam kacang almond + apel 1 buah</p>
+            <span class="meal-kkal">~200 kkal</span>
+          </div>
+        </div>
+        <div class="meal-item">
+          <div class="meal-time">12.00</div>
+          <div class="meal-content">
+            <h4>Makan Siang</h4>
+            <p>Nasi merah 1 centong + dada ayam panggang + sayuran tumis + tempe goreng</p>
+            <span class="meal-kkal">~650 kkal</span>
+          </div>
+        </div>
+        <div class="meal-item">
+          <div class="meal-time">15.30</div>
+          <div class="meal-content">
+            <h4>Pre-Workout</h4>
+            <p>Pisang 1 buah + roti gandum 1 lembar (1 jam sebelum latihan)</p>
+            <span class="meal-kkal">~250 kkal</span>
+          </div>
+        </div>
+        <div class="meal-item">
+          <div class="meal-time">19.00</div>
+          <div class="meal-content">
+            <h4>Makan Malam</h4>
+            <p>Ikan tuna/salmon + sayuran kukus + ubi rebus</p>
+            <span class="meal-kkal">~550 kkal</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container text-center">
+      <h2>Butuh Rencana Makan Khusus?</h2>
+      <p>Tim nutrisi kami siap membantu membuat meal plan yang personal untukmu.</p>
+      <a href="kontak.html" class="btn-primary">Hubungi Ahli Gizi</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">⚡ FitLife</div>
+      <p>© 2025 FitLife. Semua hak dilindungi.</p>
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="program.html">Program</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script (2).js"></script>
+</body>
+</html>

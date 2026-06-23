@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jadwal Kelas - FitLife</title>
+  <link rel="stylesheet" href="style (2).css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">⚡ FitLife</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="program.html">Program</a></li>
+      <li><a href="nutrisi.html">Nutrisi</a></li>
+      <li><a href="jadwal.html" class="active">Jadwal</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Jadwal Kelas</h1>
+      <p>Rencanakan jadwal latihanmu minggu ini</p>
+    </div>
+  </div>
+
+  <!-- PILIH HARI -->
+  <section class="section">
+    <div class="container">
+      <div class="day-tabs">
+        <button class="day-btn active" onclick="showDay('senin', this)">Sen</button>
+        <button class="day-btn" onclick="showDay('selasa', this)">Sel</button>
+        <button class="day-btn" onclick="showDay('rabu', this)">Rab</button>
+        <button class="day-btn" onclick="showDay('kamis', this)">Kam</button>
+        <button class="day-btn" onclick="showDay('jumat', this)">Jum</button>
+        <button class="day-btn" onclick="showDay('sabtu', this)">Sab</button>
+        <button class="day-btn" onclick="showDay('minggu', this)">Min</button>
+      </div>
+
+      <!-- SENIN -->
+      <div class="day-schedule active" id="senin">
+        <h3 class="day-title">Senin</h3>
+        <div class="schedule-list">
+          <div class="schedule-item">
+            <div class="sched-time">06:00 – 07:00</div>
+            <div class="sched-info">
+              <h4>Yoga Pagi</h4>
+              <p>Trainer: Sari Dewi &nbsp;|&nbsp; Studio A &nbsp;|&nbsp; Kapasitas: 15 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+          <div class="schedule-item">
+            <div class="sched-time">08:00 – 09:00</div>
+            <div class="sched-info">
+              <h4>Cardio Dasar</h4>
+              <p>Trainer: Budi Santoso &nbsp;|&nbsp; Lapangan &nbsp;|&nbsp; Kapasitas: 20 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+          <div class="schedule-item">
+            <div class="sched-time">16:00 – 17:30</div>
+            <div class="sched-info">
+              <h4>Weight Training</h4>
+              <p>Trainer: Andi Kurniawan &nbsp;|&nbsp; Gym Utama &nbsp;|&nbsp; Kapasitas: 10 orang</p>
+            </div>
+            <span class="sched-badge penuh">Penuh</span>
+          </div>
+          <div class="schedule-item">
+            <div class="sched-time">18:00 – 19:00</div>
+            <div class="sched-info">
+              <h4>HIIT Interval</h4>
+              <p>Trainer: Maya Putri &nbsp;|&nbsp; Studio B &nbsp;|&nbsp; Kapasitas: 12 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SELASA -->
+      <div class="day-schedule" id="selasa">
+        <h3 class="day-title">Selasa</h3>
+        <div class="schedule-list">
+          <div class="schedule-item">
+            <div class="sched-time">07:00 – 08:00</div>
+            <div class="sched-info">
+              <h4>Yoga Pagi</h4>
+              <p>Trainer: Sari Dewi &nbsp;|&nbsp; Studio A &nbsp;|&nbsp; Kapasitas: 15 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+          <div class="schedule-item">
+            <div class="sched-time">17:00 – 18:30</div>
+            <div class="sched-info">
+              <h4>Boxing Fitness</h4>
+              <p>Trainer: Reza Hakim &nbsp;|&nbsp; Studio B &nbsp;|&nbsp; Kapasitas: 10 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+          <div class="schedule-item">
+            <div class="sched-time">19:00 – 20:00</div>
+            <div class="sched-info">
+              <h4>Cardio Dasar</h4>
+              <p>Trainer: Budi Santoso &nbsp;|&nbsp; Lapangan &nbsp;|&nbsp; Kapasitas: 20 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RABU -->
+      <div class="day-schedule" id="rabu">
+        <h3 class="day-title">Rabu</h3>
+        <div class="schedule-list">
+          <div class="schedule-item">
+            <div class="sched-time">06:00 – 07:30</div>
+            <div class="sched-info">
+              <h4>Powerlifting</h4>
+              <p>Trainer: Andi Kurniawan &nbsp;|&nbsp; Gym Utama &nbsp;|&nbsp; Kapasitas: 8 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+          <div class="schedule-item">
+            <div class="sched-time">09:00 – 10:00</div>
+            <div class="sched-info">
+              <h4>Yoga Pagi</h4>
+              <p>Trainer: Sari Dewi &nbsp;|&nbsp; Studio A &nbsp;|&nbsp; Kapasitas: 15 orang</p>
+            </div>
+            <span class="sched-badge penuh">Penuh</span>
+          </div>
+          <div class="schedule-item">
+            <div class="sched-time">17:00 – 18:00</div>
+            <div class="sched-info">
+              <h4>HIIT Interval</h4>
+              <p>Trainer: Maya Putri &nbsp;|&nbsp; Studio B &nbsp;|&nbsp; Kapasitas: 12 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- KAMIS -->
+      <div class="day-schedule" id="kamis">
+        <h3 class="day-title">Kamis</h3>
+        <div class="schedule-list">
+          <div class="schedule-item">
+            <div class="sched-time">07:00 – 08:00</div>
+            <div class="sched-info">
+              <h4>Cardio Dasar</h4>
+              <p>Trainer: Budi Santoso &nbsp;|&nbsp; Lapangan &nbsp;|&nbsp; Kapasitas: 20 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+          <div class="schedule-item">
+            <div class="sched-time">16:00 – 17:30</div>
+            <div class="sched-info">
+              <h4>Weight Training</h4>
+              <p>Trainer: Andi Kurniawan &nbsp;|&nbsp; Gym Utama &nbsp;|&nbsp; Kapasitas: 10 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- JUMAT -->
+      <div class="day-schedule" id="jumat">
+        <h3 class="day-title">Jumat</h3>
+        <div class="schedule-list">
+          <div class="schedule-item">
+            <div class="sched-time">06:00 – 07:00</div>
+            <div class="sched-info">
+              <h4>Yoga Pagi</h4>
+              <p>Trainer: Sari Dewi &nbsp;|&nbsp; Studio A &nbsp;|&nbsp; Kapasitas: 15 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+          <div class="schedule-item">
+            <div class="sched-time">17:30 – 19:00</div>
+            <div class="sched-info">
+              <h4>Boxing Fitness</h4>
+              <p>Trainer: Reza Hakim &nbsp;|&nbsp; Studio B &nbsp;|&nbsp; Kapasitas: 10 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+          <div class="schedule-item">
+            <div class="sched-time">19:00 – 20:00</div>
+            <div class="sched-info">
+              <h4>HIIT Interval</h4>
+              <p>Trainer: Maya Putri &nbsp;|&nbsp; Studio B &nbsp;|&nbsp; Kapasitas: 12 orang</p>
+            </div>
+            <span class="sched-badge penuh">Penuh</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SABTU -->
+      <div class="day-schedule" id="sabtu">
+        <h3 class="day-title">Sabtu</h3>
+        <div class="schedule-list">
+          <div class="schedule-item">
+            <div class="sched-time">07:00 – 09:00</div>
+            <div class="sched-info">
+              <h4>Powerlifting</h4>
+              <p>Trainer: Andi Kurniawan &nbsp;|&nbsp; Gym Utama &nbsp;|&nbsp; Kapasitas: 8 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+          <div class="schedule-item">
+            <div class="sched-time">09:00 – 10:00</div>
+            <div class="sched-info">
+              <h4>Cardio Dasar</h4>
+              <p>Trainer: Budi Santoso &nbsp;|&nbsp; Lapangan &nbsp;|&nbsp; Kapasitas: 20 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+          <div class="schedule-item">
+            <div class="sched-time">16:00 – 17:00</div>
+            <div class="sched-info">
+              <h4>Yoga Sore</h4>
+              <p>Trainer: Sari Dewi &nbsp;|&nbsp; Studio A &nbsp;|&nbsp; Kapasitas: 15 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MINGGU -->
+      <div class="day-schedule" id="minggu">
+        <h3 class="day-title">Minggu</h3>
+        <div class="schedule-list">
+          <div class="schedule-item">
+            <div class="sched-time">08:00 – 09:30</div>
+            <div class="sched-info">
+              <h4>Yoga & Meditasi</h4>
+              <p>Trainer: Sari Dewi &nbsp;|&nbsp; Taman Outdoor &nbsp;|&nbsp; Kapasitas: 20 orang</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+          <div class="schedule-item">
+            <div class="sched-time">10:00 – 11:00</div>
+            <div class="sched-info">
+              <h4>Free Gym</h4>
+              <p>Latihan mandiri &nbsp;|&nbsp; Gym Utama &nbsp;|&nbsp; Semua member</p>
+            </div>
+            <span class="sched-badge tersedia">Tersedia</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container text-center">
+      <h2>Mau Daftar Kelas?</h2>
+      <p>Hubungi kami untuk reservasi dan informasi lebih lanjut tentang kelas.</p>
+      <a href="kontak.html" class="btn-primary">Daftar Kelas</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">⚡ FitLife</div>
+      <p>© 2025 FitLife. Semua hak dilindungi.</p>
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="program.html">Program</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script (2).js"></script>
+</body>
+</html>

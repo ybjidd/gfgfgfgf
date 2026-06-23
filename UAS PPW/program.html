@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Program Latihan - FitLife</title>
+  <link rel="stylesheet" href="style (1).css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">⚡ FitLife</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="program.html" class="active">Program</a></li>
+      <li><a href="nutrisi.html">Nutrisi</a></li>
+      <li><a href="jadwal.html">Jadwal</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="container">
+      <h1>Program Latihan</h1>
+      <p>Pilih program yang sesuai dengan tujuan dan kemampuanmu</p>
+    </div>
+  </div>
+
+  <!-- FILTER -->
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterProgram('semua', this)">Semua</button>
+        <button class="filter-btn" onclick="filterProgram('pemula', this)">Pemula</button>
+        <button class="filter-btn" onclick="filterProgram('menengah', this)">Menengah</button>
+        <button class="filter-btn" onclick="filterProgram('lanjutan', this)">Lanjutan</button>
+      </div>
+
+      <div class="program-grid" id="programGrid">
+
+        <div class="program-card" data-level="pemula">
+          <div class="program-badge pemula">Pemula</div>
+          <div class="program-icon">🏃</div>
+          <h3>Cardio Dasar</h3>
+          <p>Program kardio ringan untuk membangun stamina awal dan membakar kalori secara efektif.</p>
+          <ul class="program-detail">
+            <li>⏱ 30 menit / sesi</li>
+            <li>📅 3x seminggu</li>
+            <li>🔥 200-300 kkal</li>
+          </ul>
+          <a href="jadwal.html" class="btn-primary small">Mulai Sekarang</a>
+        </div>
+
+        <div class="program-card" data-level="pemula">
+          <div class="program-badge pemula">Pemula</div>
+          <div class="program-icon">🧘</div>
+          <h3>Yoga Pagi</h3>
+          <p>Sesi yoga ringan di pagi hari untuk meningkatkan fleksibilitas dan kejernihan pikiran.</p>
+          <ul class="program-detail">
+            <li>⏱ 45 menit / sesi</li>
+            <li>📅 4x seminggu</li>
+            <li>🔥 150-200 kkal</li>
+          </ul>
+          <a href="jadwal.html" class="btn-primary small">Mulai Sekarang</a>
+        </div>
+
+        <div class="program-card" data-level="menengah">
+          <div class="program-badge menengah">Menengah</div>
+          <div class="program-icon">🏋️</div>
+          <h3>Weight Training</h3>
+          <p>Latihan beban untuk membangun massa otot dan meningkatkan kekuatan tubuh bagian atas dan bawah.</p>
+          <ul class="program-detail">
+            <li>⏱ 60 menit / sesi</li>
+            <li>📅 4x seminggu</li>
+            <li>🔥 350-450 kkal</li>
+          </ul>
+          <a href="jadwal.html" class="btn-primary small">Mulai Sekarang</a>
+        </div>
+
+        <div class="program-card" data-level="menengah">
+          <div class="program-badge menengah">Menengah</div>
+          <div class="program-icon">⚡</div>
+          <h3>HIIT Interval</h3>
+          <p>Latihan intensitas tinggi dengan interval istirahat untuk membakar lemak secara maksimal.</p>
+          <ul class="program-detail">
+            <li>⏱ 45 menit / sesi</li>
+            <li>📅 3x seminggu</li>
+            <li>🔥 400-500 kkal</li>
+          </ul>
+          <a href="jadwal.html" class="btn-primary small">Mulai Sekarang</a>
+        </div>
+
+        <div class="program-card" data-level="lanjutan">
+          <div class="program-badge lanjutan">Lanjutan</div>
+          <div class="program-icon">💪</div>
+          <h3>Powerlifting</h3>
+          <p>Program angkat besi intensitas tinggi untuk atlet yang ingin meningkatkan kekuatan maksimal.</p>
+          <ul class="program-detail">
+            <li>⏱ 90 menit / sesi</li>
+            <li>📅 5x seminggu</li>
+            <li>🔥 500-600 kkal</li>
+          </ul>
+          <a href="jadwal.html" class="btn-primary small">Mulai Sekarang</a>
+        </div>
+
+        <div class="program-card" data-level="lanjutan">
+          <div class="program-badge lanjutan">Lanjutan</div>
+          <div class="program-icon">🥊</div>
+          <h3>Boxing Fitness</h3>
+          <p>Kombinasi teknik tinju dan latihan kondisi fisik untuk stamina dan refleks yang tajam.</p>
+          <ul class="program-detail">
+            <li>⏱ 75 menit / sesi</li>
+            <li>📅 4x seminggu</li>
+            <li>🔥 550-650 kkal</li>
+          </ul>
+          <a href="jadwal.html" class="btn-primary small">Mulai Sekarang</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container text-center">
+      <h2>Tidak Yakin Pilih Program Mana?</h2>
+      <p>Konsultasikan dengan trainer kami untuk rekomendasi terbaik sesuai kondisimu.</p>
+      <a href="kontak.html" class="btn-primary">Konsultasi Gratis</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">⚡ FitLife</div>
+      <p>© 2025 FitLife. Semua hak dilindungi.</p>
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="program.html">Program</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script (1).js"></script>
+</body>
+</html>
